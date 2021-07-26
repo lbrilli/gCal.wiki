@@ -1,4 +1,4 @@
-Welcome to the gCal wiki!
+Welcome to the gCal wiki! You can check it out here (not yet clickable!)
 
 * [MVP List](https://github.com/lbrilli/gCal/wiki/MVP-List)
 * [Database Schema](https://github.com/lbrilli/gCal/wiki/Database-Schema)
