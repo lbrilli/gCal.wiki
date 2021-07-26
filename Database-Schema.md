@@ -28,14 +28,16 @@
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `user_id`           | string    | not null, indexed, unique |
+| `user_id`           | string    | not null, indexed |
+| `calendar_id`           | integer    | not null, indexed |
 | `name` | string    | not null                  |
 | `date` | date    | not null                  |
 | `time` | time    | not null                  |
 | `description` | string    |                 |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-* index on `user_id, unique: true`
+* index on `user_id`
+* index on `calendar_id`
 * events belong to a user
 
 ## `Event_sharing`
