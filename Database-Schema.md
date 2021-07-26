@@ -9,6 +9,7 @@
 | `updated_at`      | datetime  | not null                  |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* Users have many Calendars, Events
 
 ## `Calendars`
 | **column name**     | **data type** | **details**                   |
@@ -21,6 +22,7 @@
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `user_id, unique: true`
+* Calendars belong to a user
 
 ## `Events`
 | **column name**     | **data type** | **details**                   |
@@ -34,6 +36,7 @@
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `user_id, unique: true`
+* events belong to a user
 
 ## `Event_sharing`
 | **column name**     | **data type** | **details**                   |
