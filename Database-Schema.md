@@ -39,6 +39,7 @@
 * index on `user_id`
 * index on `calendar_id`
 * events belong to a user
+* events belong to a calendar
 
 ## `Event_sharing`
 | **column name**     | **data type** | **details**                   |
