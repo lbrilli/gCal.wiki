@@ -1,1 +1,18 @@
-Backend Routes
+### `users`
++ `GET /api/users` - returns the user information for the User Search feature
++ `POST /api/users` - sign up
+
+### `calendars`
++ `GET /api/calendars` - returns relevant calendars (filtered by `data`/`params`)
++ `GET /api/calendars/:id` - returns calendar
++ `POST /api/calendars` - creates a calendar
++ `PATCH /api/calendars/:id` - edit a calendar
++ `DELETE /api/calendars/:id` - remove a calendar
+
+### `events`
++ `GET /api/events` - returns relevant events (filtered by `data`/`params`)
++ `GET /api/events/:id` - returns event
++ `POST /api/events` - creates a event
++ `PATCH /api/events/:id` - edit a event
++ `DELETE /api/events/:id` - remove a event
+
