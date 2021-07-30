@@ -39,13 +39,13 @@
 * events belong to an owner (user)
 * events belong to a calendar
 
-## `event_sharing`
+## `event_sharings`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `event_id`           | integer    | not null, indexed |
-| `owner_id`           | integer    | not null, indexed |
+| `user_id`           | integer    | not null, indexed |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `calendar_id`
 * index on `event_id`
-* index on `owner_id`
+* index on `user_id`
