@@ -17,7 +17,6 @@
 | `id`              | integer   | not null, primary key     |
 | `owner_id`           | string    | not null, indexed, unique |
 | `name` | string    | not null                  |
-| `description` | string    |                 |
 | `timezone` | string    |                 |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
