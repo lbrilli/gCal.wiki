@@ -15,20 +15,20 @@
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `user_id`           | string    | not null, indexed, unique |
+| `owner_id`           | string    | not null, indexed, unique |
 | `name` | string    | not null                  |
 | `description` | string    |                 |
 | `timezone` | string    |                 |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-* index on `user_id, unique: true`
+* index on `owner_id, unique: true`
 * Calendars belong to a user
 
 ## `events`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `user_id`           | string    | not null, indexed |
+| `owner_id`           | string    | not null, indexed |
 | `calendar_id`           | integer    | not null, indexed |
 | `name` | string    | not null                  |
 | `date` | date    | not null                  |
@@ -36,17 +36,16 @@
 | `description` | string    |                 |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-* index on `user_id`
+* index on `owner_id`
 * index on `calendar_id`
-* events belong to a user
+* events belong to an owner (user)
 * events belong to a calendar
 
 ## `event_sharing`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
-| `calendar_id`           | integer    | not null, indexed |
 | `event_id`           | integer    | not null, indexed |
-| `user_id`           | integer    | not null, indexed |
+| `owner_id`           | integer    | not null, indexed |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `calendar_id`
