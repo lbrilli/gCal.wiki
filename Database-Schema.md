@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -11,7 +11,7 @@
 * index on `session_token, unique: true`
 * Users have many Calendars, Events
 
-## `Calendars`
+## `calendars`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -24,7 +24,7 @@
 * index on `user_id, unique: true`
 * Calendars belong to a user
 
-## `Events`
+## `events`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -41,7 +41,7 @@
 * events belong to a user
 * events belong to a calendar
 
-## `Event_sharing`
+## `event_sharing`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `calendar_id`           | integer    | not null, indexed |
