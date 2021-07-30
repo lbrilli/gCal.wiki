@@ -1,7 +1,11 @@
-+ `/` - Splash page
-+ `/login` - form on splash page
-+ `/signup` - separate paged linked from home page
-+ `/calendar` - default calendar; logged in user homepage
++ `/` 
+  * Splash page
++ `/login`
+  * SessionForm
++ `/signup`
+  *SessionForm 
++ `/calendar`
+  * EventIndexItem
 + `/calendars/new` - create a calendar
 + `/calendars/:calendarId` - calendar show
 + `/calendars/:calendarId/edit` - update a calendar
