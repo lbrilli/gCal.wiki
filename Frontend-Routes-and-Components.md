@@ -1,11 +1,13 @@
 + `/` 
-  * Splash page
+  * `Splash page`
 + `/login`
-  * SessionForm
+  * `SessionForm`
 + `/signup`
-  *SessionForm 
-+ `/calendar`
-  * EventIndexItem
-+ `/calendars/new` - create a calendar
-+ `/calendars/:calendarId` - calendar show
-+ `/calendars/:calendarId/edit` - update a calendar
+  * `SessionForm`
++ `/calendars/new`
+  * `CalendarForm` 
++ `/calendars/:calendarId`
+  * `CalendarShow`
+    * `EventIndexItem`
++ `/calendars/:calendarId/edit`
+  * `CalendarForm`
