@@ -33,7 +33,6 @@
 | `name` | string    | not null                  |
 | `date` | date    | not null                  |
 | `time` | time    | not null                  |
-| `description` | string    |                 |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `owner_id`
@@ -50,4 +49,4 @@
 | `updated_at`      | datetime  | not null                  |
 * index on `calendar_id`
 * index on `event_id`
-* index on `user_id`
+* index on `owner_id`
