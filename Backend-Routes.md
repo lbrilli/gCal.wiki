@@ -9,8 +9,8 @@
 + `POST /api/users` - sign up
 
 ### `sessions`
-+ `POST /api/users/userId` - sign in
-+ `DELETE /api/users/` - sign out
++ `POST /api/session` - sign in
++ `DELETE /api/session` - sign out
 
 ### `calendars`
 + `GET /api/calendars` - returns relevant calendars (filtered by `data`/`params`)
