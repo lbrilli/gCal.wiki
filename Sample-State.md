@@ -34,7 +34,7 @@
         email: "birdwatcher1989@gmail.com"
       }
     },
-    Events: {
+    events: {
       1: {
         id: 1,
         userId: 3,
