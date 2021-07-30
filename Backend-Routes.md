@@ -8,6 +8,10 @@
 + `GET /api/users` - returns the user information for the user search feature for sharing calendars
 + `POST /api/users` - sign up
 
+### `sessions`
++ `POST /api/users/userId` - sign in
++ `DELETE` - sign out
+
 ### `calendars`
 + `GET /api/calendars` - returns relevant calendars (filtered by `data`/`params`)
 + `GET /api/calendars/:id` - returns calendar
