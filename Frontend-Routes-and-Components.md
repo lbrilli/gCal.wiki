@@ -9,7 +9,7 @@
 + `/calendars/:calendarId`
   * `CalendarShow`
     * `EventIndexItem`
-    * `EventFromModal`
+    * `EventFormModal`
 + `/events/new`
   * `EventForm`
 + `/events/:eventId/edit`
