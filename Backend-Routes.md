@@ -5,7 +5,7 @@
 # API Endpoints(Backend)
 ---
 ### `users`
-+ `GET /api/users` - returns the user information for the user search feature for sharing calendars
++ `GET /api/users` - returns the user information for the user search feature for sharing calendars / events
 + `POST /api/users` - sign up
 
 ### `sessions`
