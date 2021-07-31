@@ -22,7 +22,10 @@
 ### `events`
 + `GET /api/events` - returns relevant events (filtered by `data`/`params`)
 + `GET /api/events/:id` - returns event
-+ `POST /api/events` - creates a event
-+ `PATCH /api/events/:id` - edit a event
-+ `DELETE /api/events/:id` - remove a event
++ `POST /api/events` - creates an event
++ `PATCH /api/events/:id` - edit an event
++ `DELETE /api/events/:id` - remove an event
 
+### `events_sharing`
++ `POST /api/events/event_id/attendees` - add an attendee to an event
++ `DELETE /api/events/event_id/attendees` - remove an attendee from an event
