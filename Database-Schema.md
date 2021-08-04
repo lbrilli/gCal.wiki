@@ -15,7 +15,7 @@
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `owner_id`           | string    | not null, indexed, unique |
+| `owner_id`           | integer    | not null, indexed, unique |
 | `name` | string    | not null                  |
 | `timezone` | string    |                 |
 | `created_at`     | datetime  | not null                  |
@@ -27,7 +27,7 @@
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `owner_id`           | string    | not null, indexed |
+| `owner_id`           | integer    | not null, indexed |
 | `calendar_id`           | integer    | not null, indexed |
 | `name` | string    | not null                  |
 | `date` | date    | not null                  |
