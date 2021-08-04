@@ -14,9 +14,9 @@
 
 ### `calendars`
 + `GET /api/calendars` - returns relevant calendars (filtered by `data`/`params`)
-+ `GET /api/calendars/:id` - returns calendar
++ `GET /api/calendar/:id` - returns calendar
 + `POST /api/calendars` - creates a calendar
-+ `PATCH /api/calendars/:id` - edit a calendar
++ `PATCH /api/calendar/:id` - edit a calendar
 + `DELETE /api/calendars/:id` - remove a calendar
 
 ### `events`
